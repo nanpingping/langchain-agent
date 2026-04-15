@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="bd952c54-ba9c-4fec-90e3-d1697609b866" name="更改" comment="">
+    <list default="true" id="bd952c54-ba9c-4fec-90e3-d1697609b866" name="更改" comment="agent项目学习">
       <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/.idea/langchain-agent.iml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/01 test_APIKEY.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/02 using_OpenAI.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03 OpenAI库的流式输出.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/04 OpenAI库附带上下文.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OpenAI库的使用/01 using_OpenAI.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OpenAI库的使用/02 OpenAI库的流式输出.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OpenAI库的使用/03 OpenAI库附带上下文.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,7 +44,8 @@
     "Python.04 OpenAI库附带上下文.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master"
+    "git-widget-placeholder": "master",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
   }
 }]]></component>
   <component name="SharedIndexes">
@@ -63,5 +64,9 @@
       <updated>1775736544615</updated>
     </task>
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="agent项目学习" />
+    <option name="LAST_COMMIT_MESSAGE" value="agent项目学习" />
   </component>
 </project>
